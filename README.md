@@ -10,9 +10,9 @@
 ### About Me
 
 - 🎓 B.A. Applied Mathematics and Computer Science @ **UC Berkeley**, Expected May 2028
-- 💼 Previously Software Engineering Intern @ **Finbud AI**, **eSmart Solutions**, **EY.ai**, **MoMo** and **U2U Network**
+- 💼 Previously Software Engineering Intern @ **Ernst & Young**, **Finbud**, **eSmart Solutions**, **MoMo** and **U2U Network**
 - 🛠️ Tech Lead of [BearCharts](https://github.com/luongthehoang200/bearcharts), **COMPSCI 198**
-- 🌱 Currently building [Ledgerline](https://github.com/luongthehoang200/ledgerline), a payments engine in Java that AI agents can use safely
+- 🌱 Currently building [Ledgerline](https://github.com/luongthehoang200/ledgerline),A small Stripe payments engine in Java payments engine that AI agents can use safely
 - 🎯 Looking for a **Software Engineering Internship, Summer 2027**
 - 📫 Reach me on luongthehoang200@gmail.com
 
