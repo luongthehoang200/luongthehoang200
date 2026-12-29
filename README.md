@@ -10,13 +10,13 @@
 ### About Me
 
 - 🎓 B.A. Applied Mathematics and Computer Science @ **UC Berkeley**, Expected May 2028
-- 💼 Previously Software Engineering Intern @ **Ernst & Young**, **Finbud**, **eSmart Solutions**, **MoMo** and **U2U Network**
+- 💼 Previously Software Engineering Intern @ **Ernst & Young**, **Finbud**, **eSmart Solutions** and **U2U Network**
 - 🛠️ Tech Lead of [BearCharts](https://github.com/luongthehoang200/bearcharts), **COMPSCI 198**
 - 🌱 Currently building [Ledgerline](https://github.com/luongthehoang200/ledgerline),A small Stripe payments engine in Java payments engine that AI agents can use safely
 - 🎯 Looking for a **Software Engineering Internship, Summer 2027**
 - 📫 Reach me on luongthehoang200@gmail.com
 
-<img src="assets/stats.png" width="100%" alt="5 software engineering internships. 300+ users on EY's GenAI platform, which I built services for. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
+<img src="assets/stats.png" width="100%" alt="4 software engineering internships. 300+ users on EY's GenAI platform, which I built services for. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
 
 ### 01 / Projects
 
@@ -34,9 +34,8 @@
 | Company | Role | What I did |
 | :-- | :-- | :-- |
 | **Finbud AI** | Software Engineering Intern, 2026 | FastAPI and Redis backend for a financial RAG assistant with 1,200+ concurrent users at p95 under 300ms; Automated Embedding Generation, Refresh Workflows, and LLM Evaluation across 500+ test prompts to improve retrieval consistency over 10K+ financial documents.<br><br>`FastAPI` `Redis` `RAG` `HuggingFace` |
-| **eSmart Solutions** | Software Engineering Intern, 2025 | XGBoost and LightGBM content scoring with 3x weekly throughput; Implemented Prometheus Metrics, Grafana Dashboards, and Structured Logging to track pipeline health and cut debugging time by 40%.<br><br>`XGBoost` `LightGBM` `Prometheus` `Grafana` |
+| **eSmart Solutions** | Software Engineering Intern, 2025 | XGBoost and LightGBM content scoring with 3x weekly throughput, and CI/CD for the IAM service with 50% less deploy rollback risk; Implemented JWT Authorization, Input Validation, and Rate Limiting in Java Spring Boot APIs to reduce unauthorized request attempts by 45%, and Prometheus and Grafana Dashboards to cut debugging time by 40%.<br><br>`XGBoost` `LightGBM` `Spring Boot` `AWS` `GitHub Actions` `Docker` `Semgrep` `Prometheus` `Grafana` |
 | **Ernst & Young (EY.ai)** | Software Engineering Intern, 2025 | Token metering for 300+ users and 1k+ monthly AI requests; Implemented AI Guardrails, Input/Output Validation, and Prompt Injection Protection to enforce domain restrictions and secure EYQ interactions.<br><br>`Python` `FastAPI` `PostgreSQL` `Redis` `Airflow` `RAG` |
-| **MoMo** | Software Engineer Intern, Security Platform, 2025 | CI/CD for the IAM service with 50% less deploy rollback risk; Implemented JWT Authorization, Input Validation, and Rate Limiting in Java Spring Boot APIs to reduce unauthorized request attempts by 45%.<br><br>`Spring Boot` `AWS` `GitHub Actions` `Docker` `Semgrep` |
 | **U2U Network** | Software Engineer Intern, iOS and Rust, 2024 | Swift features for the [U2DPN](https://apps.apple.com/vn/app/u2dpn/id6478145991) iOS app, now on the App Store; Developed Rust Services, Kafka Event Streams, and Secure Validation Pipelines to support low latency transaction processing between the app and backend.<br><br>`Swift` `iOS` `Rust` `Kafka` |
 
 ### 03 / Stack
