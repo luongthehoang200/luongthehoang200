@@ -28,8 +28,8 @@ I build backends that stay fast and correct in production, and the AI and web pr
 | :-- | :-- | :-- |
 | **Finbud AI** | Software Engineering Intern, 2026 | FastAPI and Redis backend for a financial RAG assistant: 1,200+ concurrent users at p95 under 300ms |
 | **eSmart Solutions** | Software Engineering Intern, 2025 | Tuned XGBoost and LightGBM scoring models for 3x weekly throughput |
-| **Ernst & Young (EY.ai)** | Software Engineering Intern, 2025 | Token metering for 300K+ users and 1M+ monthly AI requests; cut RAG p95 latency by 35% |
-| **Commercial bank, Singapore** | Software Engineer Intern, Security Platform, 2025 | CI/CD for the IAM service, with 50% less deploy rollback risk |
+| **Ernst & Young (EY.ai)** | Software Engineering Intern, 2025 | Token metering for 300+ users and 1k+ monthly AI requests; Implemented AI Guardrails, Input/Output Validation, and Prompt Injection Protection to enforce domain restrictions and secure EYQ interactions. |
+| **MoMo** | Software Engineer Intern, Security Platform, 2025 | CI/CD for the IAM service, with 50% less deploy rollback risk |
 | **U2U Network** | Software Engineer Intern, iOS and Rust, 2024 | Helped ship [U2DPN](https://apps.apple.com/vn/app/u2dpn/id6478145991) to the App Store |
 
 ### 03 / Stack
