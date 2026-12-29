@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Dancing+Script:wght@700&family=JetBrains+Mono:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+/* Tokens copied from the Portfolio repo's styles.css */
+:root{--bg:#04060d;--bg-2:#050813;--fg:#eaf0ff;--muted:#8b97b8;--blue:#2f5bff;--blue-soft:#5b8cff;--blue-pale:#9db8ff;--green:#c3e88d;--purple:#c792ea;--sky:#82aaff;--line:rgba(255,255,255,.12);
+--sans:"Be Vietnam Pro",sans-serif;--mono:"JetBrains Mono",monospace;--display:"Archivo Black",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;color:var(--fg);font-family:var(--sans);overflow:hidden}
+.item{display:none;position:relative;overflow:hidden}
+/* banner */
+.banner{width:1200px;height:560px;border-radius:20px;border:1px solid var(--line);
+ background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.2px) 0 0/28px 28px,radial-gradient(700px 460px at 62% 105%,rgba(47,91,255,.38),transparent 70%),var(--bg)}
+.word{position:absolute;left:0;right:0;top:38px;text-align:center;font:400 187px/.8 var(--display);transform:scaleY(1.15);color:transparent;background:linear-gradient(#5d8bff,#2549e8 48%,#0b1a74);-webkit-background-clip:text;background-clip:text;opacity:.5}
+.copy{position:absolute;left:56px;top:122px}
+.hi{font:700 44px/1 "Dancing Script",cursive;color:#fff;position:relative;z-index:2}
+.chrome{display:block;width:fit-content;font-weight:900;font-size:138px;line-height:.86;letter-spacing:-.02em;padding:.08em .03em 0 0;color:transparent;background:linear-gradient(#fff 0%,#e8eefc 28%,#8d99b8 47%,#f4f7ff 53%,#b7c1da 76%,#fff 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px #7684a8) drop-shadow(0 2px #5d6a90) drop-shadow(0 3px #323b60) drop-shadow(0 14px 20px rgba(47,91,255,.55))}
+.role{margin-top:30px;font-size:29px;font-weight:800;letter-spacing:.02em;color:var(--blue-soft)}
+.sub{margin-top:6px;font-size:21px;font-weight:500;color:#b9c2da}
+.term{position:absolute;right:52px;top:196px;width:470px;border:1px solid var(--line);border-radius:12px;background:var(--bg-2);box-shadow:0 30px 80px -10px rgba(47,91,255,.5);transform:rotate(-1.5deg);font-family:var(--mono)}
+.bar{display:flex;gap:8px;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.bar i{width:11px;height:11px;border-radius:50%}.bar span{margin-left:8px}
+.term pre{padding:18px 20px;font:500 16px/1.8 var(--mono)}
+.m{color:var(--muted)}.g{color:var(--green)}.b{color:var(--sky)}.p{color:var(--purple)}
+.caret{display:inline-block;width:9px;height:18px;background:var(--blue-soft);vertical-align:-3px}
+/* stats strip */
+.stats{width:1200px;height:150px;border-radius:20px;border:1px solid var(--line);background:var(--bg-2)}
+.stats.on{display:grid!important;grid-template-columns:repeat(3,1fr);align-items:center}
+.stats div{padding:0 44px;border-left:1px solid var(--line)}.stats div:first-child{border:0}
+.stats b{display:block;font:400 52px/1 var(--display);color:transparent;background:linear-gradient(#8fb0ff,#3b62f5);-webkit-background-clip:text;background-clip:text}
+.stats p{margin-top:8px;font-size:19px;color:#b9c2da}
+/* link pills */
+.pill{height:44px;border-radius:22px;border:1px solid rgba(120,150,255,.4);background:var(--bg-2);font:700 16px/42px var(--mono);text-align:center;color:var(--fg)}
+.pill.solid{background:var(--blue);border-color:var(--blue)}
+/* project cards */
+.card{width:415px;height:262px;border-radius:12px;border:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 15%,transparent),transparent 50%),var(--bg-2)}
+.card .bar{padding:10px 14px;font:500 11.5px/1 var(--mono)}.card .bar i{width:9px;height:9px}
+.card .bar em{margin-left:auto;font-style:normal;color:var(--c)}
+.in{padding:17px 20px}
+.in h3{font-size:25px;font-weight:800;line-height:1.1}
+.in p{margin-top:9px;font-size:14.5px;line-height:1.5;color:#c3cbe0}
+.metric{position:absolute;left:20px;right:20px;bottom:51px;font:500 12px/1.4 var(--mono);color:var(--c)}
+.tags{position:absolute;left:20px;bottom:16px;display:flex;gap:6px}
+.tags span{font:500 11.5px/1 var(--mono);padding:6px 9px;border-radius:99px;border:1px solid var(--line);color:#b9c2da}
+</style></head><body>
+<div class="item banner" id="banner"><div class="word">PORTFOLIO</div>
+ <div class="copy"><div class="hi">Hi, I'm</div><span class="chrome">HOANG</span><span class="chrome">LUONG</span><div class="role">SOFTWARE ENGINEER INTERN</div><div class="sub">UC Berkeley · CS + Applied Math</div></div>
+ <div class="term"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>~/hoang — zsh</span></div>
+<pre><span class="m">$</span> whoami --verbose
+<span class="b">→</span> seeking  <span class="g">SWE Intern · Summer 2027</span>
+<span class="b">→</span> before   <span class="g">EY · Finbud AI · U2U</span>
+<span class="b">→</span> tracks   <span class="p">swe · ai/data · quant</span>
+<span class="b">→</span> writes   <span class="p">Go · Java · Python · TS</span>
+<span class="m">$</span> <span class="caret"></span></pre></div></div>
+<div class="item stats" id="stats"><div><b>5</b><p>software engineering internships</p></div><div><b>300K+</b><p>users on EY's GenAI platform</p></div><div><b>&lt; 300ms</b><p>p95 at 1,200+ concurrent users</p></div></div>
+<div class="item pill solid" id="link-portfolio" style="width:150px">Portfolio ↗</div>
+<div class="item pill" id="link-linkedin" style="width:140px">LinkedIn ↗</div>
+<div class="item pill" id="link-bearcharts" style="width:200px">BearCharts live ↗</div>
+<div class="item pill" id="link-u2dpn" style="width:180px">U2DPN on iOS ↗</div>
+<script>
+const G='#34d399',P='#f472b6',V='#a78bfa',S='#5b8cff';
+const cards={
+ ledgerline:[S,'Ledgerline','Java','Stripe-inspired payments engine that stays correct when things fail. AI agents can pay too, within limits their owner sets.','0 double charges with 3 crashes under load',['Java','PostgreSQL','Webhooks','MCP']],
+ streamwarden:[G,'StreamWarden','Go','Livestream moderation backend: live policy, human review queue, penalties and appeals.','2,000 events/s at p99 15 ms on a laptop',['Go','Redis Streams','Postgres','Docker']],
+ fhub:[P,'Fhub','Vue','Financial research platform built on agents that plan, compute risk in code, and fact-check their own reports.','14-tool MCP server · human approves trades',['LangGraph','Vue','Express','MongoDB']],
+ bearcharts:[V,'BearCharts','Tech Lead','Backtest a BTC or ETH investing plan on real price history, then ask an AI advisor to explain it.','Exact decimal math · COMPSCI 198 team',['React','Express','MongoDB','SSE']],
+ gatekeeper:[G,'Gatekeeper','Python','Zero Trust gateway that scores sign-in risk and gives AI agents scoped tokens that expire in 2 minutes.','54 security tests · STRIDE threat model',['FastAPI','JWT','MFA','RBAC + ABAC']],
+ llmprobe:[P,'llmprobe','Python','Security scanner for LLM apps: attacks running APIs and traces model output into dangerous code.','12 API probes · zero dependencies · SARIF',['Python','OWASP LLM','AST','CI']]};
+for(const [id,[c,t,k,d,m,tags]] of Object.entries(cards)) document.body.insertAdjacentHTML('beforeend',
+`<div class="item card" id="${id}" style="--c:${c}"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>~/projects/${id}</span><em>${k}</em></div><div class="in"><h3>${t}</h3><p>${d}</p></div><div class="metric">${m}</div><div class="tags">${tags.map(x=>`<span>${x}</span>`).join('')}</div></div>`);
+const el=document.getElementById(location.hash.slice(1));el.style.display='block';el.classList.add('on');
+</script></body></html>
