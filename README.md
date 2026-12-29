@@ -7,9 +7,16 @@
   <a href="https://apps.apple.com/vn/app/u2dpn/id6478145991"><img src="assets/link-u2dpn.png" height="36" alt="U2DPN on the iOS App Store"></a>
 </p>
 
-I build backends that stay fast and correct in production, and the AI and web products on top of them. **I'm looking for a software engineering internship for Summer 2027.**
+### About Me
 
-<img src="assets/stats.png" width="100%" alt="5 software engineering internships. 300K+ users on EY's GenAI platform, which I built services for. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
+- 🎓 B.A. Applied Mathematics and Computer Science @ **UC Berkeley**, Expected May 2028
+- 💼 Previously Software Engineering Intern @ **Finbud AI**, **eSmart Solutions**, **EY.ai**, **MoMo** and **U2U Network**
+- 🛠️ Tech Lead of [BearCharts](https://github.com/luongthehoang200/bearcharts), a student team project in **COMPSCI 198**
+- 🌱 Currently building [Ledgerline](https://github.com/luongthehoang200/ledgerline), a payments engine in Java that AI agents can use safely
+- 🎯 Looking for a **Software Engineering Internship, Summer 2027**
+- 📫 Reach me on [LinkedIn](https://linkedin.com/in/hoangtheluong)
+
+<img src="assets/stats.png" width="100%" alt="5 software engineering internships. 450+ math tutoring sessions led. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
 
 ### 01 / Projects
 
@@ -26,11 +33,11 @@ I build backends that stay fast and correct in production, and the AI and web pr
 
 | Company | Role | What I did |
 | :-- | :-- | :-- |
-| **Finbud AI** | Software Engineering Intern, 2026 | FastAPI and Redis backend for a financial RAG assistant: 1,200+ concurrent users at p95 under 300ms |
-| **eSmart Solutions** | Software Engineering Intern, 2025 | Tuned XGBoost and LightGBM scoring models for 3x weekly throughput |
-| **Ernst & Young (EY.ai)** | Software Engineering Intern, 2025 | Token metering for 300+ users and 1k+ monthly AI requests; Implemented AI Guardrails, Input/Output Validation, and Prompt Injection Protection to enforce domain restrictions and secure EYQ interactions. |
-| **MoMo** | Software Engineer Intern, Security Platform, 2025 | CI/CD for the IAM service, with 50% less deploy rollback risk |
-| **U2U Network** | Software Engineer Intern, iOS and Rust, 2024 | Helped ship [U2DPN](https://apps.apple.com/vn/app/u2dpn/id6478145991) to the App Store |
+| **Finbud AI** | Software Engineering Intern, 2026 | FastAPI and Redis backend for a financial RAG assistant with 1,200+ concurrent users at p95 under 300ms; Automated Embedding Generation, Refresh Workflows, and LLM Evaluation across 500+ test prompts to improve retrieval consistency over 10K+ financial documents.<br><br>`FastAPI` `Redis` `RAG` `HuggingFace` |
+| **eSmart Solutions** | Software Engineering Intern, 2025 | XGBoost and LightGBM content scoring with 3x weekly throughput; Implemented Prometheus Metrics, Grafana Dashboards, and Structured Logging to track pipeline health and cut debugging time by 40%.<br><br>`XGBoost` `LightGBM` `Prometheus` `Grafana` |
+| **Ernst & Young (EY.ai)** | Software Engineering Intern, 2025 | Token metering for 300+ users and 1k+ monthly AI requests; Implemented AI Guardrails, Input/Output Validation, and Prompt Injection Protection to enforce domain restrictions and secure EYQ interactions.<br><br>`Python` `FastAPI` `PostgreSQL` `Redis` `Airflow` `RAG` |
+| **MoMo** | Software Engineer Intern, Security Platform, 2025 | CI/CD for the IAM service with 50% less deploy rollback risk; Implemented JWT Authorization, Input Validation, and Rate Limiting in Java Spring Boot APIs to reduce unauthorized request attempts by 45%.<br><br>`Spring Boot` `AWS` `GitHub Actions` `Docker` `Semgrep` |
+| **U2U Network** | Software Engineer Intern, iOS and Rust, 2024 | Swift features for the [U2DPN](https://apps.apple.com/vn/app/u2dpn/id6478145991) iOS app, now on the App Store; Developed Rust Services, Kafka Event Streams, and Secure Validation Pipelines to support low latency transaction processing between the app and backend.<br><br>`Swift` `iOS` `Rust` `Kafka` |
 
 ### 03 / Stack
 
@@ -89,3 +96,9 @@ I build backends that stay fast and correct in production, and the AI and web pr
 </p>
 
 Also: SQL, RAG, LLM evals, XGBoost, Semgrep
+
+### 04 / Streak
+
+<p align="center">
+  <a href="https://github.com/luongthehoang200"><img src="https://streak-stats.demolab.com/?user=luongthehoang200&background=050813&border=2A3350&ring=2F5BFF&fire=5B8CFF&currStreakNum=EAF0FF&sideNums=EAF0FF&currStreakLabel=5B8CFF&sideLabels=B9C2DA&dates=8B97B8&stroke=2A3350&border_radius=12" alt="GitHub contribution streak"></a>
+</p>
