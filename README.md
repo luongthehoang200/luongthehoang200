@@ -14,7 +14,7 @@
 - 🛠️ Tech Lead of [BearCharts](https://github.com/luongthehoang200/bearcharts), **COMPSCI 198**
 - 🌱 Currently building [Ledgerline](https://github.com/luongthehoang200/ledgerline), a payments engine in Java that AI agents can use safely
 - 🎯 Looking for a **Software Engineering Internship, Summer 2027**
-- 📫 Reach me on [Gmail](luongthehoang200@gmail.com)
+- 📫 Reach me on luongthehoang200@gmail.com
 
 <img src="assets/stats.png" width="100%" alt="5 software engineering internships. 450+ math tutoring sessions led. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
 
