@@ -34,17 +34,58 @@ I build backends that stay fast and correct in production, and the AI and web pr
 
 ### 03 / Stack
 
-**Languages**  
-`Python` `Java` `Go` `TypeScript` `Swift` `Rust` `C++` `SQL`
+**Languages**
 
-**Backend**  
-`FastAPI` `Spring Boot` `NestJS` `Express` `Redis` `Kafka` `PostgreSQL`
+<p>
+  <img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/icons/java.svg" width="48" height="48" alt="Java" title="Java">
+  <img src="assets/icons/go.svg" width="48" height="48" alt="Go" title="Go">
+  <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/swift.svg" width="48" height="48" alt="Swift" title="Swift">
+  <img src="assets/icons/rust.svg" width="48" height="48" alt="Rust" title="Rust">
+  <img src="assets/icons/cpp.svg" width="48" height="48" alt="C++" title="C++">
+</p>
 
-**AI & Data**  
-`LangGraph` `RAG` `MCP` `Evals` `Airflow` `PyTorch` `XGBoost`
+**Backend**
 
-**Web & iOS**  
-`React` `Vue` `Redux` `Node.js` `Socket.IO` `Swift + Rust core`
+<p>
+  <img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <img src="assets/icons/spring.svg" width="48" height="48" alt="Spring Boot" title="Spring Boot">
+  <img src="assets/icons/nestjs.svg" width="48" height="48" alt="NestJS" title="NestJS">
+  <img src="assets/icons/express.svg" width="48" height="48" alt="Express" title="Express">
+  <img src="assets/icons/redis.svg" width="48" height="48" alt="Redis" title="Redis">
+  <img src="assets/icons/kafka.svg" width="48" height="48" alt="Kafka" title="Kafka">
+  <img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/icons/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB">
+</p>
 
-**Ship it**  
-`Docker` `AWS` `GitHub Actions` `Prometheus` `Grafana` `Semgrep`
+**AI & Data**
+
+<p>
+  <img src="assets/icons/langgraph.svg" width="48" height="48" alt="LangGraph" title="LangGraph">
+  <img src="assets/icons/mcp.svg" width="48" height="48" alt="Model Context Protocol" title="Model Context Protocol">
+  <img src="assets/icons/airflow.svg" width="48" height="48" alt="Airflow" title="Airflow">
+  <img src="assets/icons/pytorch.svg" width="48" height="48" alt="PyTorch" title="PyTorch">
+</p>
+
+**Web**
+
+<p>
+  <img src="assets/icons/react.svg" width="48" height="48" alt="React" title="React">
+  <img src="assets/icons/vue.svg" width="48" height="48" alt="Vue" title="Vue">
+  <img src="assets/icons/redux.svg" width="48" height="48" alt="Redux" title="Redux">
+  <img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+  <img src="assets/icons/socketio.svg" width="48" height="48" alt="Socket.IO" title="Socket.IO">
+</p>
+
+**Ship it**
+
+<p>
+  <img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+  <img src="assets/icons/aws.svg" width="48" height="48" alt="AWS" title="AWS">
+  <img src="assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions">
+  <img src="assets/icons/prometheus.svg" width="48" height="48" alt="Prometheus" title="Prometheus">
+  <img src="assets/icons/grafana.svg" width="48" height="48" alt="Grafana" title="Grafana">
+</p>
+
+Also: SQL, RAG, LLM evals, XGBoost, Semgrep
