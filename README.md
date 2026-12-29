@@ -16,7 +16,7 @@
 - 🎯 Looking for a **Software Engineering Internship, Summer 2027**
 - 📫 Reach me on luongthehoang200@gmail.com
 
-<img src="assets/stats.png" width="100%" alt="5 software engineering internships. 450+ math tutoring sessions led. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
+<img src="assets/stats.png" width="100%" alt="5 software engineering internships. 300+ users on EY's GenAI platform, which I built services for. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
 
 ### 01 / Projects
 
