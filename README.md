@@ -14,7 +14,7 @@
 - 🛠️ Tech Lead of [BearCharts](https://github.com/luongthehoang200/bearcharts), **COMPSCI 198**
 - 🌱 Currently building [Ledgerline](https://github.com/luongthehoang200/ledgerline),A small Stripe payments engine in Java payments engine that AI agents can use safely
 - 🎯 Looking for a **Software Engineering Internship, Summer 2027**
-- 📫 Reach me on luongthehoang200@gmail.com
+- 📫 Reach me on luongthehoang200@gmail.com, hoangtheluong@berkeley.edu
 
 <img src="assets/stats.png" width="100%" alt="4 software engineering internships. 300+ users on EY's GenAI platform, which I built services for. p95 latency under 300ms at 1,200+ concurrent users at Finbud AI.">
 
